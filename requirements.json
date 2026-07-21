@@ -1,0 +1,49 @@
+{
+  "project_name": "منصة إدارة أعمال الفنادق",
+  "project_type": "booking_system",
+  "color_palette": "blue-500 and gray-200",
+  "modules": [
+    "rooms",
+    "bookings",
+    "payments",
+    "services"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_rooms",
+    "book_room",
+    "manage_bookings",
+    "payment_gateway",
+    "services_list"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register",
+      "list_rooms",
+      "book_room"
+    ],
+    "user": [
+      "index",
+      "login",
+      "register",
+      "list_rooms",
+      "book_room",
+      "manage_bookings",
+      "payment_gateway"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "list_rooms",
+      "book_room",
+      "manage_bookings",
+      "payment_gateway",
+      "services_list"
+    ]
+  }
+}
